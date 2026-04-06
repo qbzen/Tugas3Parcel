@@ -1,0 +1,112 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/bg_gradient"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="22dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="REGISTER"
+            android:textColor="@color/pink_main"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/etNama"
+                android:hint="Nama Lengkap"
+                android:textColor="@color/white"
+                android:textColorHint="@color/gray_light"
+                android:backgroundTint="@color/blue_main"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/etNim"
+                android:hint="NIM (F1D023...)"
+                android:inputType="text"
+                android:textColor="@color/white"
+                android:textColorHint="@color/gray_light"
+                android:backgroundTint="@color/blue_main"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <Spinner
+                android:id="@+id/spinnerProdi"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:orientation="horizontal"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Laki-laki" android:textColor="@color/white"/>
+                <RadioButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Perempuan" android:textColor="@color/white"/>
+            </RadioGroup>
+
+            <TextView
+                android:text="Hobi (maks 2)"
+                android:textColor="@color/blue_main"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- GRID 3 KOLOM -->
+            <GridLayout
+                android:columnCount="3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <CheckBox android:id="@+id/h1" android:text="Membaca" android:textColor="@color/white" android:layout_margin="4dp"/>
+                <CheckBox android:id="@+id/h2" android:text="Gaming" android:textColor="@color/white" android:layout_margin="4dp"/>
+                <CheckBox android:id="@+id/h3" android:text="Olahraga" android:textColor="@color/white" android:layout_margin="4dp"/>
+
+                <CheckBox android:id="@+id/h4" android:text="Musik" android:textColor="@color/white" android:layout_margin="4dp"/>
+                <CheckBox android:id="@+id/h5" android:text="Traveling" android:textColor="@color/white" android:layout_margin="4dp"/>
+                <CheckBox android:id="@+id/h6" android:text="Memasak" android:textColor="@color/white" android:layout_margin="4dp"/>
+
+            </GridLayout>
+
+            <EditText
+                android:id="@+id/etHobiLain"
+                android:hint="Hobi lainnya..."
+                android:textColor="@color/white"
+                android:textColorHint="@color/gray_light"
+                android:backgroundTint="@color/blue_main"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:text="Register"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/pink_main"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

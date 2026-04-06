@@ -1,0 +1,7 @@
+<resources>
+    <color name="blue_main">#41b6e6</color>
+    <color name="pink_main">#db3eb1</color>
+    <color name="gray_light">#d0d0d0</color>
+    <color name="white">#ffffff</color>
+    <color name="black">#000000</color>
+</resources>
